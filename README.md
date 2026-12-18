@@ -36,7 +36,7 @@ PowerShell 5.1 (Windows) or PowerShell 7 (Windows, Linux). The **release zip** (
 | `-Set` | disk set in `sets\` (default `msdos71de`) |
 | `-List` | only list the files the set needs |
 | `-Eula` | text shown instead of the notice `LIZENZ.TXT` |
-| `-Installer` | `INSTALL.EXE` (default `.\INSTALL.EXE`, then `..\gdi\build\INSTALL.EXE`) |
+| `-Installer` | `INSTALL.EXE` of the GeosOne Dual Installer 2.0 (default `.\INSTALL.EXE`, then `..\gdi\build\INSTALL.EXE`); the set is for DOS, so only `INSTALL.EXE` goes on the disks, not `SETUP16.EXE` |
 | `-Disk1Free` | kilobytes left free on disk 1 for files of your own, e.g. the driver of a controller (default 256) |
 | `-Extra` | further software, one extra disk each: folders or disk images (`AHCIASPI.IMG`, `EUSBASPI.IMG` of `make package`, `EZSCSI.IMG` of [ezscsi](https://github.com/geosone/ezscsi)); Setup offers them with the options (`[Extras]`) and asks for each disk chosen, in this order |
 | `-Dirs` | also write the disk contents to folders |
